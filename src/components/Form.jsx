@@ -1,7 +1,7 @@
 import { useLocalStorage } from "../hooks/useLocalStorage";
 function Form() {
-    const { storedValue: name, setStoredValue: setName } = useLocalStorage("name", "");
-    const { storedValue: service, setStoredValue: setService } = useLocalStorage("serviceNumber", "");
+    const [ name, setName ] = useLocalStorage("name", "");
+    const [ service, setService ] = useLocalStorage("serviceNumber", "");
 
     return (
       <>

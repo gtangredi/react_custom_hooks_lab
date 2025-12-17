@@ -14,5 +14,5 @@ export function useLocalStorage(key, initialValue = null) {
         window.localStorage.setItem(key, storedValue);
     }, [key, storedValue]);
 
-    return { storedValue, setStoredValue };
+    return [ storedValue, setStoredValue ];
 }
